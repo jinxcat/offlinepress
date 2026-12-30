@@ -648,6 +648,9 @@ BROWSERS=firefox npm test      # one browser
 
 Screenshots go to `test-results/<browser>/` (a failed case's is `FAILED ….png`).
 
+`npm run test-server` tries the server alone, without a browser (`test/server/<what>.test.mjs`): the same
+image, with made-up sites on the same machine (`test/server/lib.mjs`) and no way out to the internet.
+
 **Each new feature gets a test**, in `test/features/<feature>.test.mjs`:
 
 ```js
